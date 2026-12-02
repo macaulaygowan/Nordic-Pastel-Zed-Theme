@@ -18,7 +18,7 @@ A dark Zed theme with a near-black `#030303` base, `#EAEAEA` accents, and light 
 
 ## Installation
 ### As an extension (recommended)
-Install from the Zed extension registry: open the Extensions panel (`Ctrl-Shift-X`), search for **Nord Pastel** and install. See the [extension page](https://zed.dev/extensions/nord-pastel-theme) (publishing PR: [zed-industries/extensions#8543](https://github.com/zed-industries/extensions/pull/8543)). To try it before it's published: clone this repo, open the Extensions panel and click **Install Dev Extension**, then select the cloned folder.
+Once published to the Zed extension registry, open the Extensions panel (`Ctrl-Shift-X`), search for **Nord Pastel** and install. To try it before it's published: clone this repo, open the Extensions panel and click **Install Dev Extension**, then select the cloned folder.
 
 ### Manually
 1. Copy `themes/nord-pastel.json` into your Zed themes directory:
