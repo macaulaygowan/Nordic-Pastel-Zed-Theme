@@ -17,6 +17,10 @@ A dark Zed theme with a near-black `#030303` base, `#EAEAEA` accents, and light 
 | Slate (comments, punctuation) | `#7C8EA6` / `#8FA3BB` |
 
 ## Installation
+### As an extension (recommended)
+Once published to the Zed extension registry, open the Extensions panel (`Ctrl-Shift-X`), search for **Nord Pastel** and install. To try it before it's published: clone this repo, open the Extensions panel and click **Install Dev Extension**, then select the cloned folder.
+
+### Manually
 1. Copy `themes/nord-pastel.json` into your Zed themes directory:
 
    - **macOS / Linux:** `~/.config/zed/themes/`
