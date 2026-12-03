@@ -1,5 +1,5 @@
 # Nord Pastel Dark
-A dark Zed theme with a near-black `#030303` base, `#EAEAEA` accents, and light pastel syntax colours inspired by the [Nord](https://www.nordtheme.com/) palette — soft blues, greens and violets.
+A dark Zed theme with a off-black `#030303` base, off-white `#EAEAEA` accents, and light pastel syntax colours inspired by the [Nord](https://www.nordtheme.com/) palette.
 
 ![Screenshot](screenshot.png)
 
@@ -22,17 +22,15 @@ Once published to the Zed extension registry, open the Extensions panel (`Ctrl-S
 
 ### Manually
 1. Copy `themes/nord-pastel.json` into your Zed themes directory:
-
    - **macOS / Linux:** `~/.config/zed/themes/`
    - **Windows:** `%USERPROFILE%\AppData\Roaming\Zed\themes\`
-
 2. Restart Zed (or reload the window), then open the theme selector with `Ctrl-K Ctrl-T` and pick **Nord Pastel Dark**.
 
 ### Remote development
 Zed resolves themes on the **client** machine. If you use Zed's remote development, place the theme file in the themes directory of the machine running the Zed GUI (your laptop), not the remote server.
 
 ## Contributing
-Found a colour that doesn't sit right? Open an issue or a pull request — the palette lives in `themes/nord-pastel.json`.
+Found a colour that doesn't sit right? Open an issue or a pull request; the palette lives in `themes/nord-pastel.json`. Happy to fine-tune the theme. 
 
 ## License
 [MIT](LICENSE)
