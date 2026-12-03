@@ -1,4 +1,4 @@
-# Nord Pastel Dark
+# Nord Pastel Dark Theme
 A dark Zed theme with a off-black `#030303` base, off-white `#EAEAEA` accents, and light pastel syntax colours inspired by the [Nord](https://www.nordtheme.com/) palette.
 
 ![Screenshot](screenshot.png)
