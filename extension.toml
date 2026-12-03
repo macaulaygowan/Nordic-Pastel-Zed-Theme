@@ -3,5 +3,5 @@ name = "Nord Pastel"
 version = "0.1.0"
 schema_version = 1
 authors = ["Macaulay A. Gowan <macaulaygowan@proton.me>"]
-description = "A dark Zed theme with a near-black base and pastel Nord-inspired syntax colours"
+description = "A dark Zed theme with an off-black base and pastel Nord-inspired syntax colours"
 repository = "https://github.com/macaulaygowan/Nordic-Pastel-Zed-Theme"
